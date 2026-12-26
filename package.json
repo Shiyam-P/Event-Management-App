@@ -1,0 +1,21 @@
+{
+  "name": "eventhub",
+  "private": true,
+  "description": "EventHub — event management marketplace (Next.js frontend + Express/Prisma API)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "setup": "npm --prefix backend install && npm --prefix frontend install",
+    "db:migrate": "npm --prefix backend run db:deploy",
+    "db:seed": "npm --prefix backend run db:seed",
+    "dev:api": "npm --prefix backend run dev",
+    "dev:web": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "start:api": "npm --prefix backend start",
+    "start:web": "npm --prefix frontend start",
+    "lint": "npm --prefix frontend run lint",
+    "typecheck": "cd backend && npx tsc --noEmit && cd ../frontend && npx tsc --noEmit",
+    "test:e2e": "npm --prefix backend run test:e2e"
+  }
+}
