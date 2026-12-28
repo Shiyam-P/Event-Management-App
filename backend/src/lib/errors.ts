@@ -16,3 +16,4 @@ export const forbidden = (message = 'You do not have permission to perform this 
   new AppError(403, message, 'FORBIDDEN');
 export const notFound = (what = 'Resource') => new AppError(404, `${what} not found`, 'NOT_FOUND');
 export const conflict = (message: string, code = 'CONFLICT') => new AppError(409, message, code);
+ 
