@@ -68,7 +68,7 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(function Input(
           required={required}
           aria-invalid={!!error || undefined}
           aria-describedby={error ? `${fieldId}-error` : hint ? `${fieldId}-hint` : undefined}
-          className={inputClass(error, cn(icon && 'pl-2xl', endAdornment && 'pr-2xl', className))}
+          className={inputClass(error, cn(!!icon && 'pl-2xl', !!endAdornment && 'pr-2xl', className))}
           {...rest}
         />
         {endAdornment && <div className="absolute right-xs top-1/2 -translate-y-1/2 flex items-center">{endAdornment}</div>}
